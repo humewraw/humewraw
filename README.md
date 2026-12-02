@@ -73,6 +73,4 @@
 
 [![Email](https://img.shields.io/badge/Email-Say_Hi!-22272e?style=for-the-badge&logo=gmail&logoColor=D6C5A5)](mailto:shaikhhumera1981@gmail.com)
 
-<em>but Hey... At least the GitHub profile looks good.</em> `>_<`
-
 </div>
