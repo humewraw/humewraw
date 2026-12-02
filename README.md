@@ -32,8 +32,6 @@
 
 <p><em>Just ideas, practice, experiments, and questionable amounts of curiosity.</em></p>
 
-<p><em>I'm here to learn, build, break things, fix them, and hopefully make something cool along the way. </em></p>
-
 </td>
 
 <td width="45%" valign="top">
